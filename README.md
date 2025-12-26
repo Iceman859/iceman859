@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**Iceman859/iceman859** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Systems & Automation Specialist | Backend Developer (Python & Lua)
 
-Here are some ideas to get you started:
+I am a veteran technical problem-solver with over 20 years of experience in systems optimization, hardware architecture, and OS-level troubleshooting. I am currently leveraging that deep infrastructure knowledge to build robust backend systems and automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Toolkit
+
+* **Languages:** Python, Lua, SQL
+* **Systems:** Windows Registry Tuning, Kernel Optimization, Linux CLI
+* **Infrastructure:** Server-side administration for MMO environments (SWGEmu)
+* **Tools:** Git, GitHub, VS Code, Network Troubleshooting
+
+### 🔭 Currently Working On
+* **Google IT Automation with Python:** Transitioning from systems support to enterprise-level automation.
+* **Discord Bot Development:** Building Python-based tools for community management.
+* **SWGEmu Development:** Managing game logic and server-side scripting.
+
+---
+
+### 📫 Connect with Me
+* **LinkedIn:** [linkedin.com/in/iceman859](https://www.linkedin.com/in/iceman859)
+* **Certifications:** Google Certified in Technical Support & Networking
